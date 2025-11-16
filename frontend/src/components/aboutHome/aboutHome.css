@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&display=swap");
+.cursive {
+  font-family: "Edu NSW ACT Cursive";
+  font-size: 4rem;
+  font-weight: 500;
+  color: rgb(77, 35, 1);
+}
+.cursive-nav {
+  font-family: "Edu NSW ACT Cursive";
+}
